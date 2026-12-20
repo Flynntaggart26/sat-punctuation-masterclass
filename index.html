@@ -6,7 +6,7 @@
 <style>:root{--navy:#1a365d;--blue:#2b6cb0;--light:#f8fafc;--border:#e2e8f0;--red:#991b1b;--purple:#6b21a8;--black:#111827}
 *{box-sizing:border-box}body{font-family:'Segoe UI',-apple-system,Roboto,Arial,sans-serif;color:#1a202c;line-height:1.55;background:#fff;margin:0;padding:0 20px 60px}
 .topbar{position:sticky;top:0;background:var(--navy);color:#fff;padding:10px 16px;display:flex;gap:12px;align-items:center;z-index:10;margin:0 -20px}
-.topbar a{color:#bee3f8;text-decoration:none;font-size:9pt;font-weight:600}.topbar .spacer{flex:1}.topbar button{background:#fff;color:var(--navy);border:0;border-radius:6px;padding:6px 12px;font-weight:700;cursor:pointer}
+.topbar a{color:#bee3f8;text-decoration:none;font-size:9pt;font-weight:600}.topbar .spacer{flex:1}.topbar button{background:#fff;color:var(--navy);border:0;border-radius:6px;padding:4px 8px;font-weight:700;font-size:9pt;cursor:pointer}
 .header{text-align:center;border-bottom:3px double var(--navy);padding:18px 0 14px}.header h1{margin:0;font-size:24pt;color:var(--navy);text-transform:uppercase;letter-spacing:1px}.header p{color:#4a5568;font-weight:600}
 .student-info{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;font-size:10pt;border:1px solid #cbd5e0;padding:10px 15px;border-radius:8px;background:var(--light);margin-top:14px}
 .section-title{background:var(--navy);color:#fff;padding:9px 12px;font-size:12pt;font-weight:800;text-transform:uppercase;border-radius:6px;margin:30px 0 14px;letter-spacing:.5px}
@@ -16,7 +16,7 @@
 .difficulty-badge{padding:3px 8px;font-size:7.5pt;font-weight:800;border-radius:4px;color:#fff;white-space:nowrap}.hard{background:var(--red)}.veryhard{background:var(--purple)}.extreme{background:var(--black)}
 .passage{font-size:9.5pt;background:var(--light);border-left:3px solid #cbd5e0;padding:10px 14px;margin-bottom:10px;text-align:justify}
 .question-text{font-size:9.5pt;font-weight:700;margin-bottom:8px}.options{display:grid;gap:6px;font-size:9pt}.option{padding:7px 10px;border:1px solid #edf2f7;border-radius:6px;background:#fff;cursor:pointer}.option:hover{border-color:var(--blue)}.option.sel{border-color:var(--blue);background:#ebf8ff}
-.opt-letter{font-weight:800;color:var(--blue);margin-right:6px}.q-actions{margin-top:8px}.q-actions button{background:var(--light);border:1px solid #cbd5e0;border-radius:6px;padding:5px 10px;cursor:pointer;font-weight:700;font-size:8.5pt}
+.opt-letter{font-weight:800;color:var(--blue);margin-right:6px}.q-actions{margin-top:8px}.q-actions button{background:var(--light);border:1px solid #cbd5e0;border-radius:6px;padding:4px 8px;cursor:pointer;font-weight:700;font-size:8pt}
 .q-answer{margin-top:8px;background:#f0fff4;border:1px solid #9ae6b4;border-radius:6px;padding:8px 10px;font-size:9pt}
 .answer-key-table{width:100%;border-collapse:collapse;font-size:8.5pt}.answer-key-table th,.answer-key-table td{border:1px solid #cbd5e0;padding:8px 10px;text-align:left;vertical-align:top}.answer-key-table th{background:var(--blue);color:#fff;text-transform:uppercase;font-size:8pt}.answer-key-table tr:nth-child(even){background:#f7fafc}
 .page-break{page-break-before:always}
@@ -25,7 +25,7 @@
 </style>
 </head>
 <body>
-<nav class="topbar"><strong>SAT Extreme 60</strong><a href="#punct">Punctuation 1-30</a><a href="#gram">Grammar 31-60</a><a href="#key">Answer Key</a><span class="spacer"></span><button onclick="toggleAll(true)">Show all answers</button><button onclick="toggleAll(false)">Hide</button><button onclick="doPrint()">Print / PDF</button></nav>
+<nav class="topbar"><strong>SAT Extreme 60</strong><a href="#punct">Punctuation 1-30</a><a href="#gram">Grammar 31-60</a><a href="#key">Answer Key</a><span class="spacer"></span><button onclick="toggleAll(true)">Show all answers</button><button onclick="doPrint()">Print / PDF</button></nav>
 <div class="header"><h1>SAT Extreme Challenge</h1><p>30 Punctuation + 30 Grammar — Hard / Very Hard / Extreme — Digital SAT Reading & Writing</p></div>
 <div class="student-info"><span><strong>Name:</strong> _______________________</span><span><strong>Date:</strong> ______________</span><span><strong>Target:</strong> R&W 750+</span><span><strong>Time:</strong> 70 min</span></div>
 

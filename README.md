@@ -81,13 +81,13 @@ The **SAT Punctuation Masterclass** is a comprehensive interactive workbook desi
 
 ## 📸 Screenshots
 
-<!-- Question Interface Screenshot -->
+<!-- Question Interface Screenshot (Streamlined Topbar) -->
 <p align="center">
-  <img src="https://via.placeholder.com/600x400/1a365d/ffffff?text=Question+Interface+Example" alt="Question Interface" width="600"/>
+  <img src="https://via.placeholder.com/600x400/1a365d/ffffff?text=Question+Interface+Streamlined" alt="Question Interface" width="600"/>
 </p>
 
 <p align="center">
-  <sub>Fig 1: Question interface showing a punctuation question with options and difficulty badge</sub>
+  <sub>Fig 1: Streamlined question interface with reduced-size topbar buttons (Show all answers + Print/PDF only, no redundant Hide button)</sub>
 </p>
 
 <!-- Answer Reveal Screenshot -->
@@ -114,7 +114,7 @@ The **SAT Punctuation Masterclass** is a comprehensive interactive workbook desi
 </p>
 
 <p align="center">
-  <sub>Fig 4: Responsive design on mobile devices (≤640px)</sub>
+  <sub>Fig 4: Responsive design on mobile devices (≤640px) with compact navigation</sub>
 </p>
 
 ## 📦 Installation
