@@ -822,4 +822,63 @@ function toggleAll(show){document.querySelectorAll('.q-answer').forEach(e=>e.hid
 function doPrint(){window.print();}
 document.addEventListener('click',e=>{const o=e.target.closest('.option');if(!o)return;const box=o.parentElement;box.querySelectorAll('.option').forEach(x=>x.classList.remove('sel'));o.classList.add('sel');});
 </script>
+
+<!-- Interactive Demo Quiz -->
+<div style="margin-top:60px; padding:30px 20px; background:var(--light); border-top:4px double var(--navy);">
+  <h2 style="text-align:center; color:var(--navy); margin-bottom:25px;">📋 Quick Practice: 3 Questions</h2>
+  <div id="demo-quiz">
+    <!-- Question 1 -->
+    <div class="question-card" id="demo-q1">
+      <div class="question-header"><span>Question 1 — Punctuation: Sentence Boundary</span><span class="difficulty-badge hard">HARD</span></div>
+      <div class="passage">The subterranean mycelial networks linking old-growth Douglas firs redistribute carbon and warning chemicals across the forest_______ they function less like isolated organisms than like a single cooperative system.</div>
+      <div class="question-text">Which choice completes the text so that it conforms to the conventions of Standard English?</div>
+      <div class="options">
+        <div class="option" data-q="1"><span class="opt-letter">A)</span> forest, they</div>
+        <div class="option" data-q="1"><span class="opt-letter">B)</span> forest; they</div>
+        <div class="option" data-q="1"><span class="opt-letter">C)</span> forest they</div>
+        <div class="option" data-q="1"><span class="opt-letter">D)</span> forest, and, they</div>
+      </div>
+      <div class="q-actions"><button onclick="toggleAns(1)">Show answer</button></div>
+      <div class="q-answer" id="demo-ans1" hidden><strong>B — Punctuation: Sentence Boundary.</strong> Two ICs, no conjunction -> [IC; IC]. A is a comma splice, C a run-on, D adds an illegal second comma.</div>
+    </div>
+    <!-- Question 2 -->
+    <div class="question-card" id="demo-q2">
+      <div class="question-header"><span>Question 2 — Punctuation: Colon List</span><span class="difficulty-badge hard">HARD</span></div>
+      <div class="passage">Before calibrating the cryogenic sensors for the Antarctic borehole mission, the engineering crew assembled four custom instruments_______ a distributed acoustic array, a laser fluorometer, a magnetotelluric probe, and a sterile coring module.</div>
+      <div class="question-text">Which choice completes the text so that it conforms to the conventions of Standard English?</div>
+      <div class="options">
+        <div class="option" data-q="2"><span class="opt-letter">A)</span> instruments;</div>
+        <div class="option" data-q="2"><span class="opt-letter">B)</span> instruments,</div>
+        <div class="option" data-q="2"><span class="opt-letter">C)</span> instruments:</div>
+        <div class="option" data-q="2"><span class="opt-letter">D)</span> instruments—and</div>
+      </div>
+      <div class="q-actions"><button onclick="toggleAns(2)">Show answer</button></div>
+      <div class="q-answer" id="demo-ans2" hidden><strong>C — Punctuation: Colon List.</strong> IC before blank introduces a list -> colon. Semicolon needs an IC after; a comma cannot launch a list; dash+and is unidiomatic.</div>
+    </div>
+    <!-- Question 3 -->
+    <div class="question-card" id="demo-q3">
+      <div class="question-header"><span>Question 3 — Punctuation: Singular Possessive</span><span class="difficulty-badge hard">HARD</span></div>
+      <div class="passage">After the flood breached the conservation laboratory, the chief_______ painstakingly annotated catalog of salvaged cuneiform fragments became the only record of the collection's original order.</div>
+      <div class="question-text">Which choice completes the text so that it conforms to the conventions of Standard English?</div>
+      <div class="options">
+        <div class="option" data-q="3"><span class="opt-letter">A)</span> curators</div>
+        <div class="option" data-q="3"><span class="opt-letter">B)</span> curators's</div>
+        <div class="option" data-q="3"><span class="opt-letter">C)</span> curator's</div>
+        <div class="option" data-q="3"><span class="opt-letter">D)</span> curators'</div>
+      </div>
+      <div class="q-actions"><button onclick="toggleAns(3)">Show answer</button></div>
+      <div class="q-answer" id="demo-ans3" hidden><strong>C — Punctuation: Singular Possessive.</strong> Singular 'chief curator' -> curator's. B never valid for regular nouns; D is plural.</div>
+    </div>
+  </div>
+  <div style="margin-top:30px; text-align:center;">
+    <button onclick="toggleAllAnswers(true)" style="background:var(--navy); color:white; border:0; border-radius:6px; padding:8px 16px; font-weight:700; cursor:pointer;">Show All Answers</button>
+    <button onclick="toggleAllAnswers(false)" style="background:var(--light); color:var(--navy); border:1px solid #cbd5e0; border-radius:6px; padding:8px 16px; font-weight:700; cursor:pointer; margin-left:10px;">Hide All</button>
+  </div>
+</div>
+
+<script>
+function toggleAllAnswers(show) {
+  document.querySelectorAll('.q-answer').forEach(e => e.hidden = !show);
+}
+</script>
 </body></html>
